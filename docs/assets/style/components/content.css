@@ -125,6 +125,10 @@
 .md-main {
     display: flex;
     flex-direction: column;
+    /* Keep a full screen of room for the content, so pages with little content
+       don't pull the footer halfway up the viewport. Empty space is fine. */
+    min-height: calc(100vh - var(--doc-header-height));
+    min-height: calc(100dvh - var(--doc-header-height));
 }
 
 .doc-announce {

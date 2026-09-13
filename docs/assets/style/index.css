@@ -70,6 +70,11 @@
     --doc-dark-support-brand-2: #FFF15C;
     --doc-dark-support-warning-2: #FFA260;
 
+    /* Height of the sticky header: title bar only by default, title bar plus
+       the tabs row from the tabs breakpoint on (see the media query below).
+       Expressed in rem so it follows the theme's font-size breakpoints. */
+    --doc-header-height: 3.1rem;
+
     --md-primary-fg-color: var(--doc-dark-layer-2);
     --md-primary-fg-color--light: var(--doc-dark-layer-2);
     --md-primary-fg-color--dark: var(--doc-dark-layer-2);
@@ -105,6 +110,12 @@ body {
     --doc-support-warning-2: var(--doc-dark-support-warning-2);
     --md-accent-fg-color: var(--doc-text-brand);
     --md-default-bg-color: var(--doc-bg-1);
+}
+
+@media screen and (min-width: 76.25em) {
+    :root {
+        --doc-header-height: 5.6rem;
+    }
 }
 
 .md-grid {
